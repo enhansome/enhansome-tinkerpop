@@ -278,7 +278,7 @@
                 "open_issues": 22,
                 "owner": "rmagen",
                 "repo": "elastic-gremlin",
-                "stars": 69,
+                "stars": 70,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:28:47.839Z"
@@ -1293,7 +1293,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T19:02:57.193Z",
+    "last_updated": "2026-11-29T19:28:40.102Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of useful libraries for Apache TinkerPop3 and Tinkerpop2",
