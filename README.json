@@ -21,7 +21,7 @@
                 "open_issues": 586,
                 "owner": "JanusGraph",
                 "repo": "janusgraph",
-                "stars": 5869,
+                "stars": 5872,
                 "topics": [
                   "bigtable",
                   "cassandra",
@@ -49,11 +49,11 @@
                 "id": 30449481,
                 "language": "Java",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-25T21:20:48Z",
-                "open_issues": 13,
+                "last_commit": "2026-11-30T19:44:16Z",
+                "open_issues": 12,
                 "owner": "apache",
                 "repo": "tinkerpop",
-                "stars": 2156,
+                "stars": 2157,
                 "topics": [
                   "apache",
                   "graph",
@@ -1293,7 +1293,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T19:28:40.102Z",
+    "last_updated": "2026-12-01T00:14:37.171Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of useful libraries for Apache TinkerPop3 and Tinkerpop2",
