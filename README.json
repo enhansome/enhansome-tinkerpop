@@ -21,7 +21,7 @@
                 "open_issues": 586,
                 "owner": "JanusGraph",
                 "repo": "janusgraph",
-                "stars": 5872,
+                "stars": 5873,
                 "topics": [
                   "bigtable",
                   "cassandra",
@@ -49,11 +49,11 @@
                 "id": 30449481,
                 "language": "Java",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T19:44:16Z",
-                "open_issues": 12,
+                "last_commit": "2026-12-01T20:33:49Z",
+                "open_issues": 38,
                 "owner": "apache",
                 "repo": "tinkerpop",
-                "stars": 2157,
+                "stars": 2158,
                 "topics": [
                   "apache",
                   "graph",
@@ -155,7 +155,7 @@
                 "open_issues": 26,
                 "owner": "pietermartin",
                 "repo": "sqlg",
-                "stars": 261,
+                "stars": 262,
                 "topics": [
                   "java",
                   "postgresql",
@@ -232,7 +232,7 @@
                 "id": 37631091,
                 "language": "Java",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-25T15:40:33Z",
+                "last_commit": "2026-12-01T22:47:47Z",
                 "open_issues": 44,
                 "owner": "orientechnologies",
                 "repo": "orientdb-gremlin",
@@ -1293,7 +1293,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T00:14:37.171Z",
+    "last_updated": "2026-12-02T09:17:23.526Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of useful libraries for Apache TinkerPop3 and Tinkerpop2",
