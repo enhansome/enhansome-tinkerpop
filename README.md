@@ -23,15 +23,15 @@ A curated list of only awesome TinkerPop libraries on Github.
 
 #### <A NAME="tinkerpop3-implementations"></A>Implementations
 
-* [JanusGraph](https://github.com/JanusGraph/janusgraph) ⭐ 5,873 | 🐛 586 | 🌐 Java | 📅 2026-10-28 - JanusGraph: an open-source, distributed graph database <http://janusgraph.org>
-* [TinkerPop3 implementation](https://github.com/apache/tinkerpop) ⭐ 2,158 | 🐛 38 | 🌐 Java | 📅 2026-12-01 - Mirror of Apache TinkerPop.
+* [JanusGraph](https://github.com/JanusGraph/janusgraph) ⭐ 5,879 | 🐛 591 | 🌐 Java | 📅 2026-12-23 - JanusGraph: an open-source, distributed graph database <http://janusgraph.org>
+* [TinkerPop3 implementation](https://github.com/apache/tinkerpop) ⭐ 2,160 | 🐛 45 | 🌐 Java | 📅 2027-01-01 - Mirror of Apache TinkerPop.
 * [blazegraph](https://github.com/blazegraph/database) ⚠️ Archived - TinkerPop3 [implementation](https://github.com/blazegraph/tinkerpop3) ⚠️ Archived for Blaze Graph; a high performance graph database.
 * [JanusGraph for DynamoDB (Amazon)](https://github.com/awslabs/dynamodb-janusgraph-storage-backend) ⚠️ Archived - The Amazon DynamoDB storage backend for JanusGraph.
 * [hgraphdb](https://github.com/rayokota/hgraphdb) ⭐ 263 | 🐛 12 | 🌐 Java | 📅 2026-04-29 - HBase as a TinkerPop Graph Database.
-* [sqlg](https://github.com/pietermartin/sqlg) ⭐ 262 | 🐛 26 | 🌐 HTML | 📅 2026-11-03 - Sqlg is a implementation of TinkerPop3 on a RDBMS.
-* [gremlin-javascript](https://github.com/jbmusso/gremlin-javascript) ⭐ 215 | 🐛 27 | 🌐 JavaScript | 📅 2018-04-21 - JavaScript graph database client for TinkerPop3 Gremlin Server.
-* [Unipop](https://github.com/rmagen/unipop) ⭐ 214 | 🐛 26 | 🌐 Java | 📅 2026-11-12 - OLTP Elasticsearch and JDBC backed graph.
-* [orientdb-gremlin](https://github.com/orientechnologies/orientdb-gremlin) ⭐ 97 | 🐛 44 | 🌐 Java | 📅 2026-12-01 - TinkerPop3 Graph Structure Implementation for OrientDB.
+* [sqlg](https://github.com/pietermartin/sqlg) ⭐ 261 | 🐛 26 | 🌐 HTML | 📅 2026-11-03 - Sqlg is a implementation of TinkerPop3 on a RDBMS.
+* [gremlin-javascript](https://github.com/jbmusso/gremlin-javascript) ⭐ 214 | 🐛 27 | 🌐 JavaScript | 📅 2018-04-21 - JavaScript graph database client for TinkerPop3 Gremlin Server.
+* [Unipop](https://github.com/rmagen/unipop) ⭐ 214 | 🐛 27 | 🌐 Java | 📅 2026-12-23 - OLTP Elasticsearch and JDBC backed graph.
+* [orientdb-gremlin](https://github.com/orientechnologies/orientdb-gremlin) ⭐ 97 | 🐛 43 | 🌐 Java | 📅 2026-12-14 - TinkerPop3 Graph Structure Implementation for OrientDB.
 * [tinkergraph-js](https://github.com/jbmusso/tinkergraph-js) ⭐ 72 | 🐛 2 | 🌐 JavaScript | 📅 2016-03-28 - A pure JavaScript implementation of TinkerPop's TinkerGraph in-memory graph database.
 * [Elastic Gremlin](https://github.com/rmagen/elastic-gremlin) ⭐ 70 | 🐛 22 | 🌐 Java | 📅 2015-10-26 - TinkerPop3 implementation on Elasticsearch backend.
 * [DuctileDB](https://github.com/PureSolTechnologies/DuctileDB) ⭐ 15 | 🐛 0 | 🌐 Java | 📅 2018-01-03 - Ductile DB is a graph database based on Hadoop/HBase which provides a vast set of features.
@@ -55,7 +55,7 @@ A curated list of only awesome TinkerPop libraries on Github.
 
 ##### Go
 
-* [grammes](https://github.com/northwesternmutual/grammes) ⭐ 127 | 🐛 26 | 🌐 Go | 📅 2026-08-24 - A Go package built to communicate with Apache TinkerPop™ Graph computing framework using Gremlin.
+* [grammes](https://github.com/northwesternmutual/grammes) ⭐ 127 | 🐛 25 | 🌐 Go | 📅 2026-08-24 - A Go package built to communicate with Apache TinkerPop™ Graph computing framework using Gremlin.
 * [go-gremlin](https://github.com/go-gremlin/gremlin) ⭐ 117 | 🐛 8 | 🌐 Go | 📅 2020-02-05 - Go graph database client for TinkerPop3 Gremlin Server.
 * [Gremgo](https://github.com/qasaur/gremgo) ⚠️ Archived - A fast, efficient, and easy-to-use Go client for the TinkerPop graph database stack.
 
@@ -72,7 +72,7 @@ A curated list of only awesome TinkerPop libraries on Github.
 
 ##### Javascript
 
-* [gremlin-javascript](https://github.com/jbmusso/gremlin-javascript) ⭐ 215 | 🐛 27 | 🌐 JavaScript | 📅 2018-04-21 (js) - A Gremlin Server driver for JavaScript.
+* [gremlin-javascript](https://github.com/jbmusso/gremlin-javascript) ⭐ 214 | 🐛 27 | 🌐 JavaScript | 📅 2018-04-21 (js) - A Gremlin Server driver for JavaScript.
 * [ts-tinkerpop](https://github.com/RedSeal-co/ts-tinkerpop) ⭐ 52 | 🐛 2 | 🌐 TypeScript | 📅 2015-11-18 - Utilities for using TinkerPop3 via the node-java API in Typescript.
 
 ##### PHP
@@ -147,7 +147,7 @@ A curated list of only awesome TinkerPop libraries on Github.
 * [Gremlin Language Variants](http://tinkerpop.apache.org/docs/3.2.1-SNAPSHOT/tutorials/gremlin-language-variants/) - Learn how to embed Gremlin in a host programming language.
 * [SQL2Gremlin](http://sql2gremlin.com/) - Learn Gremlin using typical patterns found when querying data with SQL.
 * [Getting Started with Graph Databases](https://academy.datastax.com/demos/getting-started-graph-databases) - Compares relational databases to graph databases and SQL to Gremlin.
-* [Graph](https://github.com/krlawrence/graph) ⭐ 863 | 🐛 17 | 🌐 Ruby | 📅 2026-09-08 - Graph Databases, Gremlin and TinkerPop - A Tutorial.
+* [Graph](https://github.com/krlawrence/graph) ⭐ 861 | 🐛 17 | 🌐 Ruby | 📅 2026-09-08 - Graph Databases, Gremlin and TinkerPop - A Tutorial.
 
 ## <A NAME="contributing"></A>How to Contribute
 
@@ -163,4 +163,4 @@ To the extent possible under law, [@mohataher](https://github.com/mohataher) has
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-01._
